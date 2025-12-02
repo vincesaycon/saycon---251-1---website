@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel Movies</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d1117;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 10px;
+            background: #111827;
+            border-bottom: 3px solid #e11d48;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        .movie-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+            gap: 20px;
+        }
+
+        .movie-card {
+            background: #1f2937;
+            width: 300px;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #e11d48;
+            transition: transform 0.3s;
+        }
+
+        .movie-card:hover {
+            transform: scale(1.05);
+        }
+
+        .movie-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin: 15px 0 10px;
+            color: #e11d48;
+        }
+
+        h3 {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        ul {
+            margin-bottom: 15px;
+            padding-left: 20px;
+        }
+
+        .stats p {
+            margin: 5px 0;
+        }
+
+        .profit {
+            color: #22c55e;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #111827;
+            margin-top: 20px;
+            color: #9ca3af;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Marvel Movies Database</h1>
+        <p>Cast • Budget • Worldwide Profit</p>
+    </header>
+
+    <section class="movie-container">
+
+        <!-- MOVIE 1 -->
+        <div class="movie-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Iron_Man_poster.jpg" alt="Iron Man Poster">
+            <h2>Iron Man (2008)</h2>
+
+            <h3>Cast</h3>
+            <ul>
+                <li>Robert Downey Jr.</li>
+                <li>Gwyneth Paltrow</li>
+                <li>Terrence Howard</li>
+            </ul>
+
+            <div class="stats">
+                <p><strong>Budget:</strong> $140M</p>
+                <p><strong>Worldwide Gross:</strong> $585M</p>
+                <p class="profit"><strong>Profit:</strong> $445M</p>
+            </div>
+        </div>
+
+        <!-- MOVIE 2 -->
+        <div class="movie-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/f/f9/TheAvengers2012Poster.jpg" alt="Avengers Poster">
+            <h2>The Avengers (2012)</h2>
+
+            <h3>Cast</h3>
+            <ul>
+                <li>Robert Downey Jr.</li>
+                <li>Chris Evans</li>
+                <li>Scarlett Johansson</li>
+                <li>Chris Hemsworth</li>
+            </ul>
+
+            <div class="stats">
+                <p><strong>Budget:</strong> $220M</p>
+                <p><strong>Worldwide Gross:</strong> $1.5B</p>
+                <p class="profit"><strong>Profit:</strong> $1.28B</p>
+            </div>
+        </div>
+
+        <!-- MOVIE 3 -->
+        <div class="movie-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/a/a0/Black_Panther_film_poster.jpg" alt="Black Panther Poster">
+            <h2>Black Panther (2018)</h2>
+
+            <h3>Cast</h3>
+            <ul>
+                <li>Chadwick Boseman</li>
+                <li>Michael B. Jordan</li>
+                <li>Lupita Nyong'o</li>
+            </ul>
+
+            <div class="stats">
+                <p><strong>Budget:</strong> $200M</p>
+                <p><strong>Worldwide Gross:</strong> $1.34B</p>
+                <p class="profit"><strong>Profit:</strong> $1.14B</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2025 Marvel Movies Fan Website</p>
+    </footer>
+</body>
+</html>
